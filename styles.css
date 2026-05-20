@@ -1,0 +1,130 @@
+:root {
+    --primary-color: #F4ACB7;
+    --secondary-color: #FFE5D9;
+    --terceary-color: #9D8189;
+    --light-text: #f5f5f5;
+    --bg-color: #faf9f6;
+    --transition: all .3s ease;
+    --font-color: #7e4d32;
+}
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+    scrollbar-color: var(--primary-color) var(--terceary-color);
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--font-color);
+    line-height: 1.6;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+    color: var(--terceary-color);
+    transition: var(--transition);
+}
+a:hover {
+    text-decoration: underline;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    z-index: 1000;
+    border-bottom: 1px solid var(--bg-color);
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    max-width: 1400px;
+    margin:  0 auto;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--bg-color);
+}
+.navbar-logo {
+    max-width: 150px;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+
+}
+.navbar-links {
+    display: flex;
+    gap: 1.5rem;
+}
+.navbar-links a {
+    position: relative;
+    padding: .5rem 0;
+    transition: var(--transition);
+}
+.nav-links a:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: var(--transition);
+}
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+.nav-links a:hover:after {
+    width: 100%;
+}
+section {
+    padding: 6rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 1rem;
+}
+.section-title:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--primary-color);
+}
+.responsive-menu {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(150px, 1fr)
+    );
+    gap: 32px;
+}
+
+.responsive-menu img {
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+}
+footer {
+    padding-top: 5%;
+    background-color: var(--secondary-color);
+}
+
+
+
